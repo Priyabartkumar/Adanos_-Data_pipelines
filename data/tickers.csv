@@ -1,0 +1,144 @@
+ticker,name,exchange,sector,aliases,is_ambiguous,context_terms
+AAPL,Apple,NASDAQ,Technology,Apple Inc,1,iphone|ipad|macbook|tim cook|app store|airpods|ios|vision pro
+MSFT,Microsoft,NASDAQ,Technology,Microsoft Corp|MSFT,0,azure|windows|satya nadella|office 365|copilot|xbox
+NVDA,Nvidia,NASDAQ,Technology,Nvidia Corp,0,gpu|h100|b200|jensen huang|cuda|blackwell|data center|hopper
+GOOGL,Alphabet,NASDAQ,Technology,Google|GOOG|Alphabet Inc,0,youtube|android|sundar pichai|search ads|gemini|waymo|cloud
+AMZN,Amazon,NASDAQ,Consumer Discretionary,Amazon.com,1,aws|prime|bezos|andy jassy|fulfillment|alexa
+META,Meta Platforms,NASDAQ,Technology,Facebook|Instagram|FB,1,zuckerberg|whatsapp|reality labs|threads|quest|metaverse
+TSLA,Tesla,NASDAQ,Consumer Discretionary,Tesla Inc,1,elon musk|model 3|model y|cybertruck|gigafactory|fsd|optimus
+BRK.B,Berkshire Hathaway,NYSE,Financials,Berkshire|BRK,0,buffett|warren buffett|charlie munger|greg abel
+JPM,JPMorgan Chase,NYSE,Financials,JPMorgan|JP Morgan|Chase,0,jamie dimon|investment bank|net interest income
+V,Visa,NYSE,Financials,Visa Inc,1,payment network|interchange|card volume|swipe fees
+MA,Mastercard,NYSE,Financials,Mastercard Inc,0,payment network|interchange|cross border volume
+UNH,UnitedHealth,NYSE,Healthcare,UnitedHealth Group|United Health,0,optum|medicare advantage|medical loss ratio
+XOM,Exxon Mobil,NYSE,Energy,Exxon|ExxonMobil,0,crude|refining|upstream|permian|barrel
+CVX,Chevron,NYSE,Energy,Chevron Corp,0,crude|refining|upstream|permian|barrel
+WMT,Walmart,NYSE,Consumer Staples,Wal-Mart|Walmart Inc,0,same store sales|grocery|comps|retail
+COST,Costco,NASDAQ,Consumer Staples,Costco Wholesale,1,membership fee|warehouse|comps|renewal rate
+HD,Home Depot,NYSE,Consumer Discretionary,Home Depot Inc,0,comps|housing|pro customer|renovation
+PG,Procter & Gamble,NYSE,Consumer Staples,Procter and Gamble|P&G,0,organic sales|pricing|volume|tide|pampers
+KO,Coca-Cola,NYSE,Consumer Staples,Coca Cola|Coke,0,case volume|pricing|bottler|sparkling
+PEP,PepsiCo,NASDAQ,Consumer Staples,Pepsi,0,frito lay|organic revenue|pricing|gatorade
+JNJ,Johnson & Johnson,NYSE,Healthcare,Johnson and Johnson|J&J,0,pharma|medtech|talc|kenvue
+LLY,Eli Lilly,NYSE,Healthcare,Lilly,0,mounjaro|zepbound|glp-1|tirzepatide|alzheimer
+ABBV,AbbVie,NYSE,Healthcare,AbbVie Inc,0,humira|skyrizi|rinvoq|immunology
+MRK,Merck,NYSE,Healthcare,Merck & Co,0,keytruda|gardasil|oncology|pipeline
+PFE,Pfizer,NYSE,Healthcare,Pfizer Inc,0,comirnaty|paxlovid|pipeline|oncology
+AVGO,Broadcom,NASDAQ,Technology,Broadcom Inc,0,hock tan|vmware|custom asic|networking|ai accelerator
+AMD,Advanced Micro Devices,NASDAQ,Technology,AMD Inc,0,mi300|lisa su|epyc|ryzen|data center gpu
+INTC,Intel,NASDAQ,Technology,Intel Corp,0,foundry|pat gelsinger|18a|lip-bu tan|xeon|fab
+CRM,Salesforce,NYSE,Technology,Salesforce Inc,0,marc benioff|crm software|agentforce|bookings
+ORCL,Oracle,NYSE,Technology,Oracle Corp,1,larry ellison|oci|cloud infrastructure|database|rpo
+ADBE,Adobe,NASDAQ,Technology,Adobe Inc,0,creative cloud|firefly|photoshop|arr
+NFLX,Netflix,NASDAQ,Communication Services,Netflix Inc,0,subscriber|ad tier|password sharing|streaming|churn
+DIS,Disney,NYSE,Communication Services,Walt Disney,0,disney+|bob iger|parks|espn|streaming
+BAC,Bank of America,NYSE,Financials,BofA|Bank of America Corp,0,net interest income|deposits|brian moynihan
+WFC,Wells Fargo,NYSE,Financials,Wells Fargo & Co,0,asset cap|net interest income|charlie scharf
+GS,Goldman Sachs,NYSE,Financials,Goldman,0,investment banking|trading revenue|david solomon
+MS,Morgan Stanley,NYSE,Financials,Morgan Stanley Inc,1,wealth management|investment banking|ted pick
+C,Citigroup,NYSE,Financials,Citi|Citibank,1,jane fraser|restructuring|net interest income
+BA,Boeing,NYSE,Industrials,Boeing Co,0,737 max|787|dreamliner|faa|deliveries|backlog
+CAT,Caterpillar,NYSE,Industrials,Caterpillar Inc,1,dealer inventory|construction|mining equipment
+GE,GE Aerospace,NYSE,Industrials,General Electric,0,larry culp|engines|leap|aerospace|services
+UBER,Uber,NYSE,Industrials,Uber Technologies,0,bookings|dara khosrowshahi|rides|delivery|take rate
+LYFT,Lyft,NASDAQ,Industrials,Lyft Inc,1,rides|bookings|take rate|drivers
+ABNB,Airbnb,NASDAQ,Consumer Discretionary,Airbnb Inc,0,nights booked|brian chesky|gross booking value
+DASH,DoorDash,NASDAQ,Consumer Discretionary,Door Dash,0,gross order value|tony xu|delivery|take rate
+SHOP,Shopify,NYSE,Technology,Shopify Inc,0,gmv|merchant solutions|tobi lutke|take rate
+SQ,Block,NYSE,Technology,Square|Block Inc,1,cash app|jack dorsey|gross profit|bitcoin|afterpay
+PYPL,PayPal,NASDAQ,Technology,PayPal Holdings,0,braintree|venmo|tpv|transaction margin
+COIN,Coinbase,NASDAQ,Financials,Coinbase Global,0,crypto|brian armstrong|trading volume|bitcoin|usdc
+HOOD,Robinhood,NASDAQ,Financials,Robinhood Markets,0,vlad tenev|options volume|net deposits|crypto
+PLTR,Palantir,NASDAQ,Technology,Palantir Technologies,0,alex karp|foundry|gotham|aip|government contracts
+SNOW,Snowflake,NYSE,Technology,Snowflake Inc,0,product revenue|net revenue retention|data cloud|sridhar
+MDB,MongoDB,NASDAQ,Technology,Mongo DB,0,atlas|developer|database|arr
+CRWD,CrowdStrike,NASDAQ,Technology,Crowd Strike,0,falcon|arr|george kurtz|cybersecurity|outage
+ZS,Zscaler,NASDAQ,Technology,Z Scaler,0,billings|arr|zero trust|jay chaudhry
+PANW,Palo Alto Networks,NASDAQ,Technology,Palo Alto,0,nikesh arora|platformization|arr|firewall
+NET,Cloudflare,NYSE,Technology,Cloud Flare,0,matthew prince|edge|workers|dollar net retention
+DDOG,Datadog,NASDAQ,Technology,Data Dog,0,observability|arr|olivier pomel
+GME,GameStop,NYSE,Consumer Discretionary,Game Stop,0,ryan cohen|short squeeze|roaring kitty|dfv|console
+AMC,AMC Entertainment,NYSE,Communication Services,AMC Theatres,0,adam aron|box office|theaters|ape|dilution
+BB,BlackBerry,NYSE,Technology,Black Berry,1,qnx|cylance|iot|john giamatteo
+BBBY,Bed Bath & Beyond,NASDAQ,Consumer Discretionary,Bed Bath and Beyond,0,liquidation|chapter 11|coupon
+NOK,Nokia,NYSE,Technology,Nokia Corp,0,5g|ran|networks|licensing
+MARA,MARA Holdings,NASDAQ,Financials,Marathon Digital,0,bitcoin mining|hashrate|halving|btc holdings
+RIOT,Riot Platforms,NASDAQ,Financials,Riot Blockchain,0,bitcoin mining|hashrate|halving|rockdale
+MSTR,MicroStrategy,NASDAQ,Technology,Strategy|Micro Strategy,0,saylor|michael saylor|bitcoin holdings|btc treasury
+RIVN,Rivian,NASDAQ,Consumer Discretionary,Rivian Automotive,0,r1t|r1s|rj scaringe|deliveries|ev
+LCID,Lucid,NASDAQ,Consumer Discretionary,Lucid Motors|Lucid Group,1,air|gravity|deliveries|peter rawlinson|ev
+NIO,NIO,NYSE,Consumer Discretionary,NIO Inc,0,deliveries|battery swap|china ev|et5
+F,Ford,NYSE,Consumer Discretionary,Ford Motor,1,f-150|lightning|jim farley|bronco|dealer
+GM,General Motors,NYSE,Consumer Discretionary,GM Co,0,mary barra|cruise|silverado|ev
+T,AT&T,NYSE,Communication Services,ATT,1,postpaid|fiber|subscriber|churn|wireless
+VZ,Verizon,NYSE,Communication Services,Verizon Communications,0,postpaid|fiber|subscriber|churn|wireless
+TGT,Target,NYSE,Consumer Discretionary,Target Corp,1,comps|same store sales|brian cornell|shrink
+GPS,Gap,NYSE,Consumer Discretionary,Gap Inc|The Gap,1,old navy|banana republic|athleta|comps
+SHEL,Shell,NYSE,Energy,Shell plc,1,lng|upstream|refining|wael sawan|barrel
+MTCH,Match Group,NASDAQ,Technology,Match,1,tinder|hinge|payers|rpp
+U,Unity Software,NYSE,Technology,Unity,1,game engine|runtime|grow|ironsource
+SNAP,Snap,NYSE,Communication Services,Snapchat|Snap Inc,1,dau|evan spiegel|ar lenses|ad revenue
+ZM,Zoom Communications,NASDAQ,Technology,Zoom|Zoom Video,1,eric yuan|enterprise seats|churn|contact center
+PTON,Peloton,NASDAQ,Consumer Discretionary,Peloton Interactive,1,subscribers|churn|tread|bike|connected fitness
+CHWY,Chewy,NYSE,Consumer Discretionary,Chewy Inc,1,autoship|active customers|nspac|pet
+CROX,Crocs,NASDAQ,Consumer Discretionary,Crocs Inc,1,hey dude|clogs|dtc|wholesale
+BYND,Beyond Meat,NASDAQ,Consumer Staples,Beyond,1,plant based|burger|distribution|ethan brown
+DAL,Delta Air Lines,NYSE,Industrials,Delta|Delta Airlines,1,rasm|casm|load factor|ed bastian|premium
+AAL,American Airlines,NASDAQ,Industrials,American Airlines Group,0,rasm|casm|load factor|robert isom
+UAL,United Airlines,NASDAQ,Industrials,United Airlines Holdings,1,rasm|casm|load factor|scott kirby
+CCL,Carnival,NYSE,Consumer Discretionary,Carnival Corp,1,occupancy|net yields|bookings|cruise
+MCD,McDonald's,NYSE,Consumer Discretionary,McDonalds,0,comps|value menu|chris kempczinski|franchise
+SBUX,Starbucks,NASDAQ,Consumer Discretionary,Starbucks Corp,0,comps|brian niccol|china|rewards
+NKE,Nike,NYSE,Consumer Discretionary,Nike Inc,0,dtc|wholesale|elliott hill|futures orders
+LULU,Lululemon,NASDAQ,Consumer Discretionary,Lululemon Athletica,0,comps|dtc|calvin mcdonald|mirror
+ARM,Arm Holdings,NASDAQ,Technology,Arm,1,royalty|licensing|rene haas|instruction set|cortex
+TSM,Taiwan Semiconductor,NYSE,Technology,TSMC,0,foundry|3nm|2nm|cowos|wafer|c c wei
+ASML,ASML,NASDAQ,Technology,ASML Holding,0,euv|lithography|high na|wafer|bookings
+MU,Micron,NASDAQ,Technology,Micron Technology,0,dram|nand|hbm|bit shipments|sanjay mehrotra
+QCOM,Qualcomm,NASDAQ,Technology,Qualcomm Inc,0,snapdragon|licensing|qtl|modem|cristiano amon
+SMCI,Super Micro,NASDAQ,Technology,Supermicro|Super Micro Computer,0,charles liang|ai server|rack|liquid cooling
+DELL,Dell,NYSE,Technology,Dell Technologies,0,isg|csg|ai server|michael dell|backlog
+HPE,Hewlett Packard Enterprise,NYSE,Technology,HPE,0,juniper|greenlake|antonio neri|ai systems
+IBM,IBM,NYSE,Technology,International Business Machines,0,watsonx|red hat|arvind krishna|consulting|mainframe
+SPY,SPDR S&P 500 ETF Trust,NYSE,ETF,SPY,1,index|etf|s&p 500|spx
+QQQ,Invesco QQQ Trust,NASDAQ,ETF,QQQ,0,nasdaq 100|index|etf|ndx
+IWM,iShares Russell 2000 ETF,NYSE,ETF,IWM,0,russell 2000|small cap|index|etf
+VOO,Vanguard S&P 500 ETF,NYSE,ETF,VOO,0,index|etf|s&p 500|vanguard
+VTI,Vanguard Total Stock Market ETF,NYSE,ETF,VTI,0,index|etf|total market|vanguard
+TLT,iShares 20+ Year Treasury Bond ETF,NASDAQ,ETF,TLT,0,treasury|duration|yields|bonds|rates
+GLD,SPDR Gold Shares,NYSE,ETF,GLD,0,gold|bullion|etf|spot gold
+ARKK,ARK Innovation ETF,NYSE,ETF,ARKK,0,cathie wood|ark invest|innovation|etf
+SOXL,Direxion Daily Semiconductor Bull 3X,NYSE,ETF,SOXL,0,leveraged|semiconductor|3x|decay
+TQQQ,ProShares UltraPro QQQ,NASDAQ,ETF,TQQQ,0,leveraged|nasdaq|3x|decay
+VIX,CBOE Volatility Index,CBOE,Index,VIX,0,volatility|implied volatility|fear index|vx
+UVXY,ProShares Ultra VIX Short-Term Futures,NYSE,ETF,UVXY,0,volatility|contango|decay|leveraged
+SOFI,SoFi Technologies,NASDAQ,Financials,SoFi,0,anthony noto|members|lending|bank charter
+AFRM,Affirm,NASDAQ,Financials,Affirm Holdings,0,gmv|bnpl|max levchin|take rate
+UPST,Upstart,NASDAQ,Financials,Upstart Holdings,0,loan originations|take rate|dave girouard|ai lending
+DKNG,DraftKings,NASDAQ,Consumer Discretionary,Draft Kings,0,handle|hold rate|jason robins|sportsbook|ggr
+RBLX,Roblox,NYSE,Communication Services,Roblox Corp,0,dau|bookings|hours engaged|david baszucki
+SPOT,Spotify,NYSE,Communication Services,Spotify Technology,0,mau|premium subscribers|daniel ek|gross margin
+PINS,Pinterest,NYSE,Communication Services,Pinterest Inc,0,mau|arpu|bill ready|ad revenue
+TTD,Trade Desk,NASDAQ,Technology,The Trade Desk,0,jeff green|ctv|spend|unified id|kokai
+ROKU,Roku,NASDAQ,Communication Services,Roku Inc,0,streaming households|platform revenue|anthony wood|arpu
+ENPH,Enphase Energy,NASDAQ,Energy,Enphase,0,microinverter|solar|iq battery|safe harbor
+FSLR,First Solar,NASDAQ,Energy,First Solar Inc,0,module|bookings|backlog|cdte|thin film
+PLUG,Plug Power,NASDAQ,Energy,Plug Power Inc,0,hydrogen|electrolyzer|fuel cell|andy marsh|cash burn
+OXY,Occidental Petroleum,NYSE,Energy,Occidental,0,permian|crude|vicki hollub|buffett|oxy
+MRNA,Moderna,NASDAQ,Healthcare,Moderna Inc,0,mrna|spikevax|pipeline|stephane bancel|rsv
+NVAX,Novavax,NASDAQ,Healthcare,Novavax Inc,0,vaccine|nuvaxovid|sanofi|pipeline
+CVNA,Carvana,NYSE,Consumer Discretionary,Carvana Co,0,retail units|gpu per unit|ernie garcia|used car
+WBD,Warner Bros Discovery,NASDAQ,Communication Services,Warner Brothers Discovery|WBD,0,max|david zaslav|studios|linear networks
+PARA,Paramount Global,NASDAQ,Communication Services,Paramount,0,paramount+|skydance|linear|studios
+INTU,Intuit,NASDAQ,Technology,Intuit Inc,0,turbotax|quickbooks|credit karma|sasan goodarzi
+NOW,ServiceNow,NYSE,Technology,Service Now,1,bill mcdermott|subscription revenue|crpo|workflow
+WDAY,Workday,NASDAQ,Technology,Workday Inc,0,subscription revenue|backlog|carl eschenbach|hcm
+TEAM,Atlassian,NASDAQ,Technology,Atlassian Corp,1,jira|confluence|cloud migration|mike cannon-brookes
+HUBS,HubSpot,NYSE,Technology,Hub Spot,0,arr|customers|yamini rangan|crm
+TWLO,Twilio,NYSE,Technology,Twilio Inc,0,messaging|segment|khozema shipchandler|dollar net expansion
+OKTA,Okta,NASDAQ,Technology,Okta Inc,0,identity|arr|todd mckinnon|auth0
+DOCU,Docusign,NASDAQ,Technology,DocuSign,0,billings|arr|allan thygesen|iam
+ZI,ZoomInfo,NASDAQ,Technology,Zoom Info,0,arr|henry schuck|go to market|data
+APP,AppLovin,NASDAQ,Technology,App Lovin,0,axon|adam foroughi|advertising|ecommerce ads
+CELH,Celsius Holdings,NASDAQ,Consumer Staples,Celsius,0,energy drink|pepsi distribution|retail sales
+MNST,Monster Beverage,NASDAQ,Consumer Staples,Monster,1,energy drink|pricing|bang|distribution

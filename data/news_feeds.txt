@@ -1,0 +1,106 @@
+# RSS/Atom feeds for the news collector. One URL per line; '#' comments ignored.
+# Each feed is its own channel with its own cursor and ETag, so a dead feed
+# costs one logged error per poll and nothing else.
+
+# --- wire services and majors ---
+https://feeds.reuters.com/reuters/businessNews
+https://feeds.reuters.com/reuters/companyNews
+https://feeds.reuters.com/news/wealth
+https://feeds.a.dj.com/rss/RSSMarketsMain.xml
+https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml
+https://feeds.a.dj.com/rss/RSSWSJD.xml
+https://feeds.bloomberg.com/markets/news.rss
+https://feeds.bloomberg.com/technology/news.rss
+https://feeds.bloomberg.com/economics/news.rss
+https://www.ft.com/companies?format=rss
+https://www.ft.com/markets?format=rss
+
+# --- CNBC ---
+https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664
+https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069
+https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910
+https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10001147
+https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000115
+
+# --- MarketWatch ---
+https://feeds.content.dowjones.io/public/rss/mw_topstories
+https://feeds.content.dowjones.io/public/rss/mw_marketpulse
+https://feeds.content.dowjones.io/public/rss/mw_bulletins
+https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines
+
+# --- Yahoo Finance ---
+https://finance.yahoo.com/news/rssindex
+https://finance.yahoo.com/rss/topstories
+
+# --- Seeking Alpha ---
+https://seekingalpha.com/market_currents.xml
+https://seekingalpha.com/feed.xml
+https://seekingalpha.com/tag/earnings-center.xml
+
+# --- Investing.com ---
+https://www.investing.com/rss/news_25.rss
+https://www.investing.com/rss/news_285.rss
+https://www.investing.com/rss/news_1065.rss
+https://www.investing.com/rss/stock_Technical.rss
+https://www.investing.com/rss/market_overview.rss
+
+# --- Business Insider / Fortune / Forbes ---
+https://markets.businessinsider.com/rss/news
+https://www.businessinsider.com/sai/rss
+https://fortune.com/feed/fortune-feeds/?id=3230629
+https://www.forbes.com/investing/feed/
+https://www.forbes.com/business/feed/
+
+# --- Barron's / Kiplinger / TheStreet ---
+https://feeds.a.dj.com/rss/RSSBarronsStocksToWatchToday.xml
+https://www.kiplinger.com/feeds/all.rss
+https://www.thestreet.com/.rss/full/
+
+# --- Benzinga / Zacks / Motley Fool ---
+https://www.benzinga.com/feed
+https://www.benzinga.com/news/feed
+https://www.benzinga.com/analyst-ratings/feed
+https://www.zacks.com/rss/rss_zer.php
+https://www.fool.com/feeds/index.aspx
+https://www.fool.com/a/feeds/partner/google?id=foolwatch
+
+# --- tech and sector press (moves single names hard) ---
+https://techcrunch.com/feed/
+https://www.theverge.com/rss/index.xml
+https://arstechnica.com/feed/
+https://www.wired.com/feed/rss
+https://feeds.arstechnica.com/arstechnica/technology-lab
+https://www.tomshardware.com/feeds/all
+https://www.anandtech.com/rss/
+https://semiwiki.com/feed/
+https://www.datacenterdynamics.com/en/rss/
+
+# --- energy, commodities, shipping ---
+https://oilprice.com/rss/main
+https://www.rigzone.com/news/rss/rigzone_latest.aspx
+https://gcaptain.com/feed/
+https://www.mining.com/feed/
+
+# --- healthcare and biotech ---
+https://www.fiercebiotech.com/rss/xml
+https://www.fiercepharma.com/rss/xml
+https://endpts.com/feed/
+https://www.statnews.com/feed/
+
+# --- financials and macro ---
+https://www.federalreserve.gov/feeds/press_all.xml
+https://www.sec.gov/news/pressreleases.rss
+https://home.treasury.gov/news/press-releases/feed
+https://www.bls.gov/feed/news_release.rss
+https://apnews.com/hub/business?outputType=xml
+
+# --- aggregators and regional ---
+https://news.google.com/rss/search?q=stock+market+when:1d&hl=en-US&gl=US&ceid=US:en
+https://news.google.com/rss/search?q=earnings+report+when:1d&hl=en-US&gl=US&ceid=US:en
+https://www.scmp.com/rss/92/feed
+https://www.japantimes.co.jp/feed/
+https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+https://www.moneycontrol.com/rss/marketreports.xml
+https://www.theglobeandmail.com/investing/?service=rss
+https://www.cityam.com/feed/
+https://www.proactiveinvestors.co.uk/companies/rss

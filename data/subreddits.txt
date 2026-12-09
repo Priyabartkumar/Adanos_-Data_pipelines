@@ -1,0 +1,99 @@
+# Subreddits the Reddit collector polls. One per line; '#' comments ignored.
+# Each becomes its own channel with its own cursor, so adding one here does not
+# disturb the others' watermarks.
+
+# --- core retail trading ---
+wallstreetbets
+wallstreetbetsogs
+wallstreetbetsnew
+stocks
+investing
+stockmarket
+options
+thetagang
+pennystocks
+smallstreetbets
+shortsqueeze
+daytrading
+swingtrading
+algotrading
+optionstrading
+
+# --- research and value ---
+securityanalysis
+valueinvesting
+dividends
+dividendinvesting
+financialindependence
+bogleheads
+etfs
+investmentclub
+stock_picks
+fundamentals
+
+# --- sectors and themes ---
+spacs
+biotechplays
+weedstocks
+energystocks
+semiconductors
+artificial
+singularity
+selfdrivingcars
+electricvehicles
+solar
+renewableenergy
+uraniumsqueeze
+goldandsilverstocks
+miningstocks
+reits
+shipping
+airlines
+
+# --- crypto adjacent (equity-linked tickers appear constantly) ---
+cryptocurrency
+bitcoin
+cryptomarkets
+ethtrader
+
+# --- macro and news ---
+economics
+economy
+finance
+business
+news
+worldnews
+futurology
+
+# --- international ---
+canadianinvestor
+ukinvesting
+eupersonalfinance
+asx_bets
+ausfinance
+indianstockmarket
+chinastocks
+
+# --- ticker-specific communities ---
+gme
+superstonk
+amcstock
+teslainvestorsclub
+realtesla
+nvda_stock
+palantir
+sofi
+bb_stock
+clov
+wish_stock
+spce
+niostock
+
+# --- discussion and sentiment ---
+investingforbeginners
+stocksandtrading
+tradingview
+technicalanalysis
+trakstocks
+maxjustrisk
+vitards

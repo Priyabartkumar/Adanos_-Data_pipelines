@@ -1,0 +1,15 @@
+Own the pipeline that turns millions of posts from Reddit, X, news and Polymarket into one sentiment signal per ticker, from ingestion to the API response.
+
+About the role
+
+The Adanos pipeline reads WallStreetBets and 60+ other subreddits, cashtag posts on X, headlines from 100+ financial news sources and the prediction markets on Polymarket. It matches each post to a ticker and checks the context of the match. Then it scores the sentiment and stores the result for the API.
+
+You join the engineering team and own a large part of this pipeline. You decide how a source is read, how a mention is stored and how a number reaches the API. You plan the work with the founder and ship your own changes to production.
+
+What you will do
+
+Build and run the collectors for Reddit, X, news and Polymarket, with rate limits, retries and backfills.
+
+Improve how mentions are matched to tickers. A name match never counts alone. A context check decides whether a post about "Apple" means the company.
+
+Run the sentiment models in production. Social posts go through a hybrid of VADER and Twitter-RoBERTa with a finance lexicon. News goes through our own model.

@@ -1,0 +1,109 @@
+# Local stack: TimescaleDB, Redis, and the three pipeline processes.
+#
+#   docker compose up -d timescale redis   # dependencies only
+#   docker compose run --rm migrate        # create the schema + load tickers
+#   docker compose up -d collectors worker api
+#
+# The three app services are separate on purpose: collectors are I/O bound and
+# scale with the number of sources, the worker is CPU bound and scales with
+# cores, and the API scales with request volume. Coupling them would mean
+# scaling all three to fix a bottleneck in one.
+
+name: adanos
+
+x-app: &app
+  build:
+    context: .
+    dockerfile: Dockerfile
+  env_file: .env
+  environment:
+    ADANOS_DATABASE__DSN: postgresql+asyncpg://adanos:adanos@timescale:5432/adanos
+    ADANOS_REDIS__URL: redis://redis:6379/0
+    ADANOS_LOG_JSON: "true"
+    HF_HOME: /models
+  volumes:
+    - ./data:/app/data:ro
+    - models:/models
+  depends_on:
+    timescale:
+      condition: service_healthy
+    redis:
+      condition: service_healthy
+  restart: unless-stopped
+
+services:
+  timescale:
+    image: timescale/timescaledb:latest-pg16
+    environment:
+      POSTGRES_USER: adanos
+      POSTGRES_PASSWORD: adanos
+      POSTGRES_DB: adanos
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U adanos -d adanos"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    command:
+      - postgres
+      - -c
+      - shared_preload_libraries=timescaledb
+      - -c
+      - max_connections=200
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    # AOF on: the queue holds documents that have not been scored yet, and a
+    # restart losing them means losing ingestion work.
+    command:
+      - redis-server
+      - --appendonly
+      - "yes"
+      - --maxmemory-policy
+      - noeviction
+
+  # One-shot: schema then ticker universe. Run before the app services.
+  migrate:
+    <<: *app
+    command: >
+      sh -c "python -m adanos migrate && python -m adanos load-tickers"
+    restart: "no"
+
+  collectors:
+    <<: *app
+    command: ["python", "-m", "adanos", "collect"]
+
+  worker:
+    <<: *app
+    # Workers share one loaded copy of the models, so threads beat processes here.
+    command: ["python", "-m", "adanos", "work", "--workers", "2"]
+
+  api:
+    <<: *app
+    command: ["python", "-m", "adanos", "serve", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:8000/health').status==200 else 1)\""]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 40s
+
+volumes:
+  pgdata:
+  redisdata:
+  # Model weights are ~500MB; a named volume stops every rebuild re-downloading.
+  models:
